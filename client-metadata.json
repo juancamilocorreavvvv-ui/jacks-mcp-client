@@ -1,0 +1,16 @@
+{
+  "client_id": "https://juancamilocorreavvvv-ui.github.io/jacks-mcp-client/client-metadata.json",
+  "client_name": "JACKS PRODUCTIONS V8.4 RDP",
+  "redirect_uris": [
+    "http://127.0.0.1:18766/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "user_read speech_history_read flows text_to_speech"
+}
